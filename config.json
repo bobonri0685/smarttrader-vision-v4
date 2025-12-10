@@ -1,0 +1,12 @@
+{
+    "capture": {
+        "monitor": 1,
+        "region": [
+            48,
+            240,
+            1139,
+            582
+        ],
+        "interval_seconds": 1.0
+    }
+}

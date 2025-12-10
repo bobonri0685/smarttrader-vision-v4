@@ -1,0 +1,25 @@
+2025-12-10 11:00:35 | INFO     | SmartTrader Vision | Sistema de logging inicializado: logs\smarttrader_20251210_110035.log
+2025-12-10 11:03:59 | INFO     | SmartTrader Vision | Inicializando componentes...
+2025-12-10 11:03:59 | INFO     | SmartTrader Vision | Motor de sinais inicializado com sucesso
+2025-12-10 11:03:59 | ERROR    | SmartTrader Vision | Erro crítico: 'SignalEngine1M' object has no attribute 'run_debug_loop'
+Traceback (most recent call last):
+  File "C:\Users\Diogo\OneDrive\Documentos\Python\test_smarttrader\main.py", line 428, in option_start_engine
+    engine.run_debug_loop()
+    ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'SignalEngine1M' object has no attribute 'run_debug_loop'
+2025-12-10 11:09:34 | INFO     | SmartTrader Vision | Inicializando componentes...
+2025-12-10 11:09:34 | INFO     | SmartTrader Vision | Motor de sinais inicializado com sucesso
+2025-12-10 11:09:34 | ERROR    | SmartTrader Vision | Erro crítico: 'SignalEngine1M' object has no attribute 'run_debug_loop'
+Traceback (most recent call last):
+  File "C:\Users\Diogo\OneDrive\Documentos\Python\test_smarttrader\main.py", line 428, in option_start_engine
+    engine.run_debug_loop()
+    ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'SignalEngine1M' object has no attribute 'run_debug_loop'
+2025-12-10 11:09:43 | INFO     | SmartTrader Vision | Inicializando componentes...
+2025-12-10 11:09:43 | INFO     | SmartTrader Vision | Motor de sinais inicializado com sucesso
+2025-12-10 11:09:43 | ERROR    | SmartTrader Vision | Erro crítico: 'SignalEngine1M' object has no attribute 'run_debug_loop'
+Traceback (most recent call last):
+  File "C:\Users\Diogo\OneDrive\Documentos\Python\test_smarttrader\main.py", line 428, in option_start_engine
+    engine.run_debug_loop()
+    ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'SignalEngine1M' object has no attribute 'run_debug_loop'

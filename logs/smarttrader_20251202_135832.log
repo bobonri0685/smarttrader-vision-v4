@@ -1,0 +1,12 @@
+2025-12-02 13:58:32 | INFO     | SmartTrader Vision | Sistema de logging inicializado: logs\smarttrader_20251202_135832.log
+2025-12-02 13:58:33 | INFO     | SmartTrader Vision | Inicializando componentes...
+2025-12-02 13:58:33 | INFO     | SmartTrader Vision | Motor de sinais inicializado com sucesso
+2025-12-02 13:58:57 | ERROR    | SmartTrader Vision | Erro crítico: 'SignalEngine1M' object has no attribute 'last_closed_candle_time'
+Traceback (most recent call last):
+  File "C:\Users\Diogo\OneDrive\Documentos\Python\smarttrader_vision_v.3.0\main.py", line 428, in option_start_engine
+    engine.run_debug_loop()
+  File "C:\Users\Diogo\OneDrive\Documentos\Python\smarttrader_vision_v.3.0\src\signals\engine_1m.py", line 1339, in run_debug_loop
+    closed_candle_time = self.last_closed_candle_time
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'SignalEngine1M' object has no attribute 'last_closed_candle_time'
+2025-12-02 13:59:47 | INFO     | SmartTrader Vision | Aplicação encerrada pelo usuário

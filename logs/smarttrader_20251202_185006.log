@@ -1,0 +1,12 @@
+2025-12-02 18:50:06 | INFO     | SmartTrader Vision | Sistema de logging inicializado: logs\smarttrader_20251202_185006.log
+2025-12-02 18:50:16 | INFO     | SmartTrader Vision | Inicializando componentes...
+2025-12-02 18:50:16 | INFO     | SmartTrader Vision | Motor de sinais inicializado com sucesso
+2025-12-02 18:51:58 | ERROR    | SmartTrader Vision | Erro crítico: 'target_candle_time'
+Traceback (most recent call last):
+  File "C:\Users\Diogo\OneDrive\Documentos\Python\smarttrader_vision_v.3.0\main.py", line 428, in option_start_engine
+    engine.run_debug_loop()
+  File "C:\Users\Diogo\OneDrive\Documentos\Python\smarttrader_vision_v.3.0\src\signals\engine_1m.py", line 1355, in run_debug_loop
+    if closed_candle_time < pending["target_candle_time"]:
+                            ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'target_candle_time'
+2025-12-02 18:52:34 | INFO     | SmartTrader Vision | Aplicação encerrada pelo usuário

@@ -1,0 +1,27 @@
+12:58:01 | INFO     | Motor iniciado com validação externa
+12:58:57 | ERROR    | Erro: 'SignalEngine1M' object has no attribute 'extract_candles_data'
+Traceback (most recent call last):
+  File "C:\Users\Diogo\OneDrive\Documentos\Python\smarttrader_vision_v.4.0\main.py", line 243, in iniciar_motor
+    engine.run_debug_loop()
+  File "C:\Users\Diogo\OneDrive\Documentos\Python\smarttrader_vision_v.4.0\src\signals\engine_1m.py", line 347, in run_debug_loop
+    candles_data = self.extract_candles_data()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'SignalEngine1M' object has no attribute 'extract_candles_data'
+12:59:07 | INFO     | Motor iniciado com validação externa
+12:59:57 | ERROR    | Erro: 'SignalEngine1M' object has no attribute 'extract_candles_data'
+Traceback (most recent call last):
+  File "C:\Users\Diogo\OneDrive\Documentos\Python\smarttrader_vision_v.4.0\main.py", line 243, in iniciar_motor
+    engine.run_debug_loop()
+  File "C:\Users\Diogo\OneDrive\Documentos\Python\smarttrader_vision_v.4.0\src\signals\engine_1m.py", line 347, in run_debug_loop
+    candles_data = self.extract_candles_data()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'SignalEngine1M' object has no attribute 'extract_candles_data'
+13:00:41 | INFO     | Motor iniciado com validação externa
+13:00:57 | ERROR    | Erro: 'SignalEngine1M' object has no attribute 'extract_candles_data'
+Traceback (most recent call last):
+  File "C:\Users\Diogo\OneDrive\Documentos\Python\smarttrader_vision_v.4.0\main.py", line 243, in iniciar_motor
+    engine.run_debug_loop()
+  File "C:\Users\Diogo\OneDrive\Documentos\Python\smarttrader_vision_v.4.0\src\signals\engine_1m.py", line 347, in run_debug_loop
+    Captura frame e extrai dados normalizados dos candles.
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'SignalEngine1M' object has no attribute 'extract_candles_data'

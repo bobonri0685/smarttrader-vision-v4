@@ -1,0 +1,4 @@
+2025-12-10 12:25:15 | INFO     | SmartTrader Vision | Sistema de logging inicializado: logs\smarttrader_20251210_122515.log
+2025-12-10 12:25:17 | INFO     | SmartTrader Vision | Inicializando componentes...
+2025-12-10 12:25:17 | INFO     | SmartTrader Vision | Motor de sinais inicializado com sucesso
+2025-12-10 12:31:20 | INFO     | SmartTrader Vision | Aplicação encerrada pelo usuário

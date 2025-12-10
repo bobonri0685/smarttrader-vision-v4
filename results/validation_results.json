@@ -1,0 +1,29 @@
+{
+  "last_update": "2025-12-07T19:22:15.949910",
+  "results": [],
+  "summary": {
+    "total_signals": 0.0,
+    "wins": 0.0,
+    "losses": 0.0,
+    "pushes": 0.0,
+    "nulls": 0.0,
+    "total_pnl": 0.0,
+    "win_rate": 0.0,
+    "profit_factor": 0.0,
+    "call_signals": 0.0,
+    "call_wins": 0.0,
+    "put_signals": 0.0,
+    "put_wins": 0.0,
+    "strong_signals": 0.0,
+    "strong_wins": 0.0,
+    "moderate_signals": 0.0,
+    "moderate_wins": 0.0,
+    "weak_signals": 0.0,
+    "weak_wins": 0.0,
+    "call_win_rate": 0.0,
+    "put_win_rate": 0.0,
+    "strong_win_rate": 0.0,
+    "moderate_win_rate": 0.0,
+    "weak_win_rate": 0.0
+  }
+}
